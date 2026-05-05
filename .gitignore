@@ -1,0 +1,59 @@
+# ==============================
+# PassVault - Root .gitignore
+# ==============================
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.sw?
+
+# ==============================
+# Backend
+# ==============================
+
+# Python 仮想環境
+backend/.venv/
+
+# Python キャッシュ
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+
+# ログファイル（個人のアクセス履歴・IP等を含む）
+backend/*.log
+backend/service-*.log
+
+# ビルド済みフロントエンド（コミット不要）
+backend/static/
+
+# 設定ファイル（マスターパスワードハッシュ・SMTP認証情報等を含む）
+backend/config.json
+
+# 設定ファイルの場所指示ファイル（個人パスを含む）
+backend/config_location.txt
+
+# データベースファイル
+backend/*.db
+
+# ==============================
+# Frontend
+# ==============================
+
+# 依存パッケージ
+frontend/node_modules/
+
+# ビルド成果物
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+
+# ローカル設定
+frontend/*.local

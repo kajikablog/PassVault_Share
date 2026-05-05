@@ -1,0 +1,24 @@
+# 設定ファイル（マスターパスワードハッシュ・SMTP認証情報等を含む）
+config.json
+
+# 設定ファイルの場所指示ファイル（個人パスを含む）
+config_location.txt
+
+# ログファイル（アクセス履歴・IPアドレス等を含む）
+*.log
+service-*.log
+
+# Python 仮想環境
+.venv/
+
+# Python キャッシュ
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ビルド済みフロントエンド
+static/
+
+# データベースファイル
+*.db
